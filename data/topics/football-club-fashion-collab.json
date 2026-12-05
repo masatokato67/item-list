@@ -71,9 +71,29 @@
     },
     {
       "rank": 2,
+      "name": "パリ・サン=ジェルマン JP LOGO SWEAT（EDIFICE）",
+      "description": "パリの名所をあしらったクルーネックスウェット。胸にノートルダムのライン画、背中にパリ市の紋章の船、左袖に赤いエッフェル塔のパッチが入ります。ベージュ・ネイビー・ワインレッドの3色で、1万円を切る価格。",
+      "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/edifice/cabinet/item/195/td3195-01_1.jpg?_ex=400x400",
+      "price": 9900,
+      "rating": 0.0,
+      "pros": [
+        "パリの街をモチーフにした意匠",
+        "ベージュ・ネイビー・ワインレッドの3色",
+        "1万円以下"
+      ],
+      "cons": [
+        "ロゴが大きめで好みが分かれる",
+        "レビューがまだ付いていない"
+      ],
+      "rakutenUrl": "https://item.rakuten.co.jp/edifice/td3195/",
+      "rakutenAffiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00u46do.ao28qd12.g00u46do.ao28r8cd/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedifice%2Ftd3195%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fedifice%2Fi%2F10023214%2F&rafcid=wsc_i_is_c383db76-ddea-4530-a50a-5eec0ddb6925",
+      "section": "psg"
+    },
+    {
+      "rank": 3,
       "name": "パリ・サン=ジェルマン JP ICI C'EST PARIS SWEAT（EDIFICE）",
       "description": "クラブのスローガン「ICI C'EST PARIS（ここがパリだ）」を主役にしたスウェット。配色がブラックとベージュで、クラブカラーの赤と青を使っていないぶん、普段のコーディネートに入れやすい一枚です。",
-      "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/edifice/cabinet/item/194/td3194-01_1.jpg?_ex=400x400",
+      "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/edifice/cabinet/item/194/td3194-03_1.jpg?_ex=400x400",
       "price": 9900,
       "rating": 0.0,
       "pros": [
@@ -90,7 +110,27 @@
       "section": "psg"
     },
     {
-      "rank": 3,
+      "rank": 4,
+      "name": "パリ・サン=ジェルマン JP DUAL LAYER ZIP（EDIFICE）",
+      "description": "前身頃を二重にしたジップパーカー。クラブ名を大きく出さず、服の作りで見せるタイプです。ブラック・グレー・ブラウンの3色で、どれもクラブカラーの赤と青を使っていません。",
+      "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/edifice/cabinet/item/218/sz2218-01_1.jpg?_ex=400x400",
+      "price": 16500,
+      "rating": 0.0,
+      "pros": [
+        "二重構造のジップパーカー",
+        "クラブカラーを使わない3色展開",
+        "ロゴが控えめで普段着に混ぜやすい"
+      ],
+      "cons": [
+        "1万6千円台の価格帯",
+        "レビューがまだ付いていない"
+      ],
+      "rakutenUrl": "https://item.rakuten.co.jp/edifice/sz2218/",
+      "rakutenAffiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00u46do.ao28qd12.g00u46do.ao28r8cd/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedifice%2Fsz2218%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fedifice%2Fi%2F10022861%2F&rafcid=wsc_i_is_c383db76-ddea-4530-a50a-5eec0ddb6925",
+      "section": "psg"
+    },
+    {
+      "rank": 5,
       "name": "パリ・サン=ジェルマン JP Stripe Hoodie（EDIFICE）",
       "description": "クラブの象徴であるセンターストライプをパーカーに置き換えたモデル。ブラックとネイビーの2色で、ユニフォームの柄をそのまま私服に持ってきた形です。この特集のなかでは価格が高めの位置づけ。",
       "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/edifice/cabinet/item/109/tb2109-01_1.jpg?_ex=400x400",
@@ -110,7 +150,7 @@
       "section": "psg"
     },
     {
-      "rank": 4,
+      "rank": 6,
       "name": "パリ・サン=ジェルマン JP Pocketable set up2（EDIFICE）",
       "description": "この特集で唯一のセットアップ。持ち運びを想定した「Pocketable」の名前どおり、かさばらない素材で作られています。ブラウン・ブラック・グレーの3色で、クラブものという前提を知らなければ分からない見た目です。",
       "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/edifice/cabinet/item/149/sb0149-07_1.jpg?_ex=400x400",
@@ -130,7 +170,27 @@
       "section": "psg"
     },
     {
-      "rank": 5,
+      "rank": 7,
+      "name": "パリ・サン=ジェルマン × Score Draw 1986（EDIFICE）",
+      "description": "シティやチェルシーの復刻シャツと同じScore Drawとの一枚で、こちらは1986年のPSG。この特集では、同じ復刻の系統をPSGで見られる唯一のアイテムです。ホワイトの1色。",
+      "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/edifice/cabinet/item/346/sa3346-01_1.jpg?_ex=400x400",
+      "price": 12100,
+      "rating": 0.0,
+      "pros": [
+        "Score Drawによる1986年の復刻",
+        "他クラブの復刻と並べて選べる",
+        "ホワイトで合わせやすい"
+      ],
+      "cons": [
+        "1色のみで選択肢がない",
+        "レビューがまだ付いていない"
+      ],
+      "rakutenUrl": "https://item.rakuten.co.jp/edifice/sa3346/",
+      "rakutenAffiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00u46do.ao28qd12.g00u46do.ao28r8cd/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedifice%2Fsa3346%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fedifice%2Fi%2F10021108%2F&rafcid=wsc_i_is_c383db76-ddea-4530-a50a-5eec0ddb6925",
+      "section": "psg"
+    },
+    {
+      "rank": 8,
       "name": "隈研吾 × パリ・サン=ジェルマン グラフィックプリント オープンカラーシャツ（EDIFICE）",
       "description": "建築家の隈研吾とクラブの三者コラボ。グラフィックをプリントしたオープンカラーシャツで、ブラックとホワイトの2色。確認した時点では30%OFFのセール価格が付いていました。",
       "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/edifice/cabinet/item/401/jb3401-04_1.jpg?_ex=400x400",
@@ -150,7 +210,7 @@
       "section": "psg"
     },
     {
-      "rank": 6,
+      "rank": 9,
       "name": "JEAN JULIEN × PSG TEE 2（EDIFICE）",
       "description": "フランス人イラストレーター、ジャン・ジュリアンとのコラボTシャツ。ブラック・ホワイト・ネイビー・グレーの4色で、絵としての見え方が強いので、クラブものという文脈を知らない相手にも通じます。",
       "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/edifice/cabinet/item/581/rx8581-04_1.jpg?_ex=400x400",
@@ -167,6 +227,66 @@
       ],
       "rakutenUrl": "https://item.rakuten.co.jp/edifice/rx8581/",
       "rakutenAffiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00u46do.ao28qd12.g00u46do.ao28r8cd/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedifice%2Frx8581%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fedifice%2Fi%2F10020839%2F&rafcid=wsc_i_is_c383db76-ddea-4530-a50a-5eec0ddb6925",
+      "section": "psg"
+    },
+    {
+      "rank": 10,
+      "name": "NAO YOSHIHARA × PSG RIKISHI GRAPHIC TEE（EDIFICE）",
+      "description": "日本人アーティストとのコラボTシャツ。力士をモチーフにしたグラフィックで、PSGの日本企画らしい一枚です。ブラックとホワイトの2色。",
+      "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/edifice/cabinet/item/421/sd8421-01_1.jpg?_ex=400x400",
+      "price": 11000,
+      "rating": 0.0,
+      "pros": [
+        "力士モチーフという日本企画らしい切り口",
+        "ブラックとホワイトの2色",
+        "絵として成立するグラフィック"
+      ],
+      "cons": [
+        "モチーフの好みが大きく分かれる",
+        "レビューがまだ付いていない"
+      ],
+      "rakutenUrl": "https://item.rakuten.co.jp/edifice/sd8421/",
+      "rakutenAffiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00u46do.ao28qd12.g00u46do.ao28r8cd/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedifice%2Fsd8421%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fedifice%2Fi%2F10021334%2F&rafcid=wsc_i_is_c383db76-ddea-4530-a50a-5eec0ddb6925",
+      "section": "psg"
+    },
+    {
+      "rank": 11,
+      "name": "Futura × パリ・サン=ジェルマン グラフィックプリント スウェット（EDIFICE）",
+      "description": "グラフィティ出身のアーティスト、フューチュラとのコラボスウェット。ホワイトの1色で、確認した時点では30%OFFの表示が付いていました。アートものとして着られる一枚です。",
+      "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/edifice/cabinet/item/651/jc4651-01_1.jpg?_ex=400x400",
+      "price": 10010,
+      "rating": 0.0,
+      "pros": [
+        "アーティストとのコラボスウェット",
+        "確認時点で30%OFFの表示",
+        "ホワイトで合わせやすい"
+      ],
+      "cons": [
+        "セール品なのでサイズが欠けやすい",
+        "セール価格は終了する可能性がある"
+      ],
+      "rakutenUrl": "https://item.rakuten.co.jp/edifice/jc4651/",
+      "rakutenAffiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00u46do.ao28qd12.g00u46do.ao28r8cd/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedifice%2Fjc4651%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fedifice%2Fi%2F10008430%2F&rafcid=wsc_i_is_c383db76-ddea-4530-a50a-5eec0ddb6925",
+      "section": "psg"
+    },
+    {
+      "rank": 12,
+      "name": "NEW ERA CORE 9FORTY PSG（EDIFICE）",
+      "description": "ニューエラのキャップにPSGを載せたモデル。この特集でいちばん安く、5,000円を切ります。服まで手を出すほどではないが何か欲しい、という場合の入口になります。",
+      "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/edifice/cabinet/item/496/th2496-01_1.jpg?_ex=400x400",
+      "price": 4620,
+      "rating": 0.0,
+      "pros": [
+        "この特集で最も安い",
+        "ニューエラの定番シルエット",
+        "ネイビーで合わせやすい"
+      ],
+      "cons": [
+        "サイズ調整式で細かいフィットは選べない",
+        "レビューがまだ付いていない"
+      ],
+      "rakutenUrl": "https://item.rakuten.co.jp/edifice/th2496/",
+      "rakutenAffiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00u46do.ao28qd12.g00u46do.ao28r8cd/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedifice%2Fth2496%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fedifice%2Fi%2F10023524%2F&rafcid=wsc_i_is_c383db76-ddea-4530-a50a-5eec0ddb6925",
       "section": "psg"
     },
     {
@@ -231,22 +351,22 @@
     },
     {
       "rank": 4,
-      "name": "リバプールFC Fake Leather Track Pants（417 BY EDIFICE）",
-      "description": "フェイクレザーのトラックパンツ。ジャージの形でありながら素材が革調なので、スポーツというより街寄りの見え方になります。ブラウンとブラックの2色。",
-      "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/edifice/cabinet/item/070/qq2070-04_1.jpg?_ex=400x400",
-      "price": 13750,
+      "name": "リバプールFC Reversible snap fleece（417 BY EDIFICE）",
+      "description": "表裏を使い分けられるリバーシブルのフリース。ブラックとレッドの2色で、片面を選べば普段着、もう片面でクラブものとして着られます。この特集のリバプールでは最も高い一着。",
+      "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/edifice/cabinet/item/219/sz2219-01_1.jpg?_ex=400x400",
+      "price": 24200,
       "rating": 0.0,
       "pros": [
-        "ジャージの形を革調素材で作った変化球",
-        "ブラウンとブラックの2色",
-        "上をシンプルにするだけで成立する"
+        "リバーシブルで2通りに着られる",
+        "フリースで冬に使える",
+        "ブラックとレッドの2色"
       ],
       "cons": [
-        "素材の質感が写真と印象が変わりやすい",
+        "2万4千円台と高額",
         "レビューがまだ付いていない"
       ],
-      "rakutenUrl": "https://item.rakuten.co.jp/edifice/qq2070/",
-      "rakutenAffiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00u46do.ao28qd12.g00u46do.ao28r8cd/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedifice%2Fqq2070%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fedifice%2Fi%2F10018265%2F&rafcid=wsc_i_is_c383db76-ddea-4530-a50a-5eec0ddb6925",
+      "rakutenUrl": "https://item.rakuten.co.jp/edifice/sz2219/",
+      "rakutenAffiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00u46do.ao28qd12.g00u46do.ao28r8cd/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedifice%2Fsz2219%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fedifice%2Fi%2F10022860%2F&rafcid=wsc_i_is_c383db76-ddea-4530-a50a-5eec0ddb6925",
       "section": "liverpool"
     },
     {
@@ -271,6 +391,66 @@
     },
     {
       "rank": 6,
+      "name": "リバプールFC 96 HOME TRACK JACKET（417 BY EDIFICE）",
+      "description": "1996年のホームをもとにしたトラックジャケット。復刻シャツと違い、着るのは上着なので年式ものでも普段着に落としやすい形です。SHANKLY BOMBER JACKETと同じ価格帯。",
+      "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/edifice/cabinet/item/719/rx9719-01_1.jpg?_ex=400x400",
+      "price": 15950,
+      "rating": 0.0,
+      "pros": [
+        "1996年という年式が明確",
+        "トラックジャケットで羽織れる",
+        "復刻ものの中では普段着に寄る"
+      ],
+      "cons": [
+        "年式ものなので好みが分かれる",
+        "レビューがまだ付いていない"
+      ],
+      "rakutenUrl": "https://item.rakuten.co.jp/edifice/rx9719/",
+      "rakutenAffiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00u46do.ao28qd12.g00u46do.ao28r8cd/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedifice%2Frx9719%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fedifice%2Fi%2F10020866%2F&rafcid=wsc_i_is_c383db76-ddea-4530-a50a-5eec0ddb6925",
+      "section": "liverpool"
+    },
+    {
+      "rank": 7,
+      "name": "リバプールFC Sports Jacket（417 BY EDIFICE）",
+      "description": "ジャケットという名前ですが分類はカットソーで、羽織りとして使える薄手の一枚。ワインレッド・ブラック・グリーンの3色で、赤をそのまま使わない配色がこのラインらしいところです。",
+      "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/edifice/cabinet/item/208/th1208-01_1.jpg?_ex=400x400",
+      "price": 19800,
+      "rating": 0.0,
+      "pros": [
+        "羽織りとして使える薄手の作り",
+        "ワインレッド・ブラック・グリーンの3色",
+        "クラブの赤を直接使わない配色"
+      ],
+      "cons": [
+        "アウターほどの防寒性はない",
+        "レビューがまだ付いていない"
+      ],
+      "rakutenUrl": "https://item.rakuten.co.jp/edifice/th1208/",
+      "rakutenAffiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00u46do.ao28qd12.g00u46do.ao28r8cd/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedifice%2Fth1208%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fedifice%2Fi%2F10023518%2F&rafcid=wsc_i_is_c383db76-ddea-4530-a50a-5eec0ddb6925",
+      "section": "liverpool"
+    },
+    {
+      "rank": 8,
+      "name": "リバプールFC Fake Leather Track Pants（417 BY EDIFICE）",
+      "description": "フェイクレザーのトラックパンツ。ジャージの形でありながら素材が革調なので、スポーツというより街寄りの見え方になります。ブラウンとブラックの2色。",
+      "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/edifice/cabinet/item/070/qq2070-04_1.jpg?_ex=400x400",
+      "price": 13750,
+      "rating": 0.0,
+      "pros": [
+        "ジャージの形を革調素材で作った変化球",
+        "ブラウンとブラックの2色",
+        "上をシンプルにするだけで成立する"
+      ],
+      "cons": [
+        "素材の質感が写真と印象が変わりやすい",
+        "レビューがまだ付いていない"
+      ],
+      "rakutenUrl": "https://item.rakuten.co.jp/edifice/qq2070/",
+      "rakutenAffiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00u46do.ao28qd12.g00u46do.ao28r8cd/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedifice%2Fqq2070%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fedifice%2Fi%2F10018265%2F&rafcid=wsc_i_is_c383db76-ddea-4530-a50a-5eec0ddb6925",
+      "section": "liverpool"
+    },
+    {
+      "rank": 9,
       "name": "リバプールFC Argyle Knit（417 BY EDIFICE）",
       "description": "アーガイル柄のニット。サッカーというよりクラシックな服の文脈で、クラブカラーを柄のなかに溶かしています。レッドとブラックの2色。",
       "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/edifice/cabinet/item/068/qq2068-01_1.jpg?_ex=400x400",
@@ -287,6 +467,66 @@
       ],
       "rakutenUrl": "https://item.rakuten.co.jp/edifice/qq2068/",
       "rakutenAffiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00u46do.ao28qd12.g00u46do.ao28r8cd/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedifice%2Fqq2068%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fedifice%2Fi%2F10018292%2F&rafcid=wsc_i_is_c383db76-ddea-4530-a50a-5eec0ddb6925",
+      "section": "liverpool"
+    },
+    {
+      "rank": 10,
+      "name": "リバプールFC Crew neck mall knit（417 BY EDIFICE）",
+      "description": "モール糸を使ったクルーネックのニット。アーガイルより無地寄りなので、柄物が苦手な場合はこちらです。ブラックとワインレッドの2色。",
+      "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/edifice/cabinet/item/211/th1211-01_1.jpg?_ex=400x400",
+      "price": 13200,
+      "rating": 0.0,
+      "pros": [
+        "柄のないニットで合わせやすい",
+        "ブラックとワインレッドの2色",
+        "Argyle Knitと同じ価格帯"
+      ],
+      "cons": [
+        "クラブものとしての見た目は弱い",
+        "レビューがまだ付いていない"
+      ],
+      "rakutenUrl": "https://item.rakuten.co.jp/edifice/th1211/",
+      "rakutenAffiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00u46do.ao28qd12.g00u46do.ao28r8cd/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedifice%2Fth1211%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fedifice%2Fi%2F10023521%2F&rafcid=wsc_i_is_c383db76-ddea-4530-a50a-5eec0ddb6925",
+      "section": "liverpool"
+    },
+    {
+      "rank": 11,
+      "name": "リバプールFC Emblem shirt（417 BY EDIFICE）",
+      "description": "この特集で数少ない襟付きのシャツ。エンブレムを使いつつ、形はごく普通のシャツなので、オフィスに近い場面でも着られます。ブルーとネイビーの2色。",
+      "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/edifice/cabinet/item/188/rz2188-04_1.jpg?_ex=400x400",
+      "price": 9900,
+      "rating": 0.0,
+      "pros": [
+        "襟付きのシャツで着る場面を選ばない",
+        "ブルーとネイビーの2色",
+        "1万円以下"
+      ],
+      "cons": [
+        "クラブものだと気づかれにくい",
+        "レビューがまだ付いていない"
+      ],
+      "rakutenUrl": "https://item.rakuten.co.jp/edifice/rz2188/",
+      "rakutenAffiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00u46do.ao28qd12.g00u46do.ao28r8cd/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedifice%2Frz2188%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fedifice%2Fi%2F10021016%2F&rafcid=wsc_i_is_c383db76-ddea-4530-a50a-5eec0ddb6925",
+      "section": "liverpool"
+    },
+    {
+      "rank": 12,
+      "name": "リバプールFC BOOK TOTE（417 BY EDIFICE）",
+      "description": "服ではなくトートバッグ。4,400円とこのクラブの中では最も安く、服のサイズを気にせず贈れます。ブラックとベージュの2色。",
+      "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/edifice/cabinet/item/396/qn6396-02_1.jpg?_ex=400x400",
+      "price": 4400,
+      "rating": 0.0,
+      "pros": [
+        "このクラブで最も安い",
+        "サイズを気にせず選べる",
+        "ブラックとベージュの2色"
+      ],
+      "cons": [
+        "容量や素材は商品ページの確認が必要",
+        "レビューがまだ付いていない"
+      ],
+      "rakutenUrl": "https://item.rakuten.co.jp/edifice/qn6396/",
+      "rakutenAffiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00u46do.ao28qd12.g00u46do.ao28r8cd/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedifice%2Fqn6396%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fedifice%2Fi%2F10018144%2F&rafcid=wsc_i_is_c383db76-ddea-4530-a50a-5eec0ddb6925",
       "section": "liverpool"
     },
     {
@@ -634,12 +874,12 @@
     {
       "id": "psg",
       "heading": "パリ・サン=ジェルマン × EDIFICE",
-      "intro": "日本でいちばん数が多いのがこの組み合わせです。EDIFICEはパリ・サン=ジェルマンのアパレルを日本企画（商品名の「JP」）で作っていて、Tシャツからセットアップ、建築家やイラストレーターとの三者コラボまで並びます。クラブ色を抑えた落ち着いた配色が多いので、普段着に混ぜやすいのはこのラインです。"
+      "intro": "日本でいちばん数が多いのがこの組み合わせです。EDIFICEはパリ・サン=ジェルマンのアパレルを日本企画（商品名の「JP」）で作っていて、Tシャツからセットアップ、建築家やアーティストとの三者コラボまで並びます。クラブ色を抑えた落ち着いた配色が多いので、普段着に混ぜやすいのはこのライン。キャップの4,620円からジャケットまで、価格の幅も広く取れます。"
     },
     {
       "id": "liverpool",
       "heading": "リバプールFC × 417 BY EDIFICE",
-      "intro": "同じベイクルーズの417 BY EDIFICEが扱っているのがリバプールFCのライン。クラブのアンセム「You'll Never Walk Alone」の頭文字YNWAや、名監督シャンクリーの名前をアイテム名に使うなど、クラブの歴史を服の意匠に落とし込んでいます。赤を主役にしないデザインも多いので、サッカー好き以外にも説明しやすい一群です。"
+      "intro": "同じベイクルーズの417 BY EDIFICEが扱っているのがリバプールFCのライン。クラブのアンセム「You'll Never Walk Alone」の頭文字YNWAや、名監督シャンクリーの名前をアイテム名に使うなど、クラブの歴史を服の意匠に落とし込んでいます。赤をそのまま使わずワインレッドに寄せたものが多く、サッカー好き以外にも説明しやすい一群です。"
     },
     {
       "id": "bayern",
@@ -688,5 +928,5 @@
   ],
   "viewCount": 0,
   "createdAt": "2026-11-16",
-  "updatedAt": "2026-11-16"
+  "updatedAt": "2026-12-06"
 }
